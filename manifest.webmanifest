@@ -1,0 +1,17 @@
+{
+  "name": "Cash for Hunt",
+  "short_name": "Cash Hunt",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d12",
+  "theme_color": "#080d12",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
